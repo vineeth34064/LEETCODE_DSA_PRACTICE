@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/vineeth34064/LEETCODE_DSA_PRACTICE/tree/master/3042-count-prefix-and-suffix-pairs-i) |
 | [3483-unique-3-digit-even-numbers](https://github.com/vineeth34064/LEETCODE_DSA_PRACTICE/tree/master/3483-unique-3-digit-even-numbers) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/vineeth34064/LEETCODE_DSA_PRACTICE/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
+| [3842-toggle-light-bulbs](https://github.com/vineeth34064/LEETCODE_DSA_PRACTICE/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/vineeth34064/LEETCODE_DSA_PRACTICE/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3483-unique-3-digit-even-numbers](https://github.com/vineeth34064/LEETCODE_DSA_PRACTICE/tree/master/3483-unique-3-digit-even-numbers) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/vineeth34064/LEETCODE_DSA_PRACTICE/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/vineeth34064/LEETCODE_DSA_PRACTICE/tree/master/3842-toggle-light-bulbs) |
 ## Recursion
 |  |
 | ------- |
@@ -50,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2089-find-target-indices-after-sorting-array](https://github.com/vineeth34064/LEETCODE_DSA_PRACTICE/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2094-finding-3-digit-even-numbers](https://github.com/vineeth34064/LEETCODE_DSA_PRACTICE/tree/master/2094-finding-3-digit-even-numbers) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/vineeth34064/LEETCODE_DSA_PRACTICE/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/vineeth34064/LEETCODE_DSA_PRACTICE/tree/master/3842-toggle-light-bulbs) |
 ## Enumeration
 |  |
 | ------- |
@@ -110,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/vineeth34064/LEETCODE_DSA_PRACTICE/tree/master/0067-add-binary) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/vineeth34064/LEETCODE_DSA_PRACTICE/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/vineeth34064/LEETCODE_DSA_PRACTICE/tree/master/3498-reverse-degree-of-a-string) |
+| [3842-toggle-light-bulbs](https://github.com/vineeth34064/LEETCODE_DSA_PRACTICE/tree/master/3842-toggle-light-bulbs) |
 ## Binary Search
 |  |
 | ------- |
